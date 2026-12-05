@@ -1,5 +1,5 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
-    <application android:theme="@android:style/Theme.Material.Light.NoActionBar" android:label="Վարկ և Հիփոթեք" android:usesCleartextTraffic="true">
+    <application android:theme="@android:style/Theme.Material.Light.NoActionBar" android:label="Х–Х«Х¶ХЎХ¶ХЅХЎХЇХЎХ¶ Х°ХЎХ·ХѕХ«Х№Х¶ХҐЦЂ" android:usesCleartextTraffic="true">
         <activity android:name=".MainActivity" android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
